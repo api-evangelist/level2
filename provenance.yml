@@ -107,6 +107,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -168,6 +171,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/level2-lifecycle.yml:
@@ -1011,7 +1017,820 @@ artifacts:
   openapi/level2-verify-user-api-openapi.yml:
     method: harvested
     evidence: declared in the artifact
+  overlays/level2-accept-collaboration-invitation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-accounts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-add-showcase-videos-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-admin-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-auth-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-backtest-on-different-timeframe-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-backtest-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-backtesting-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-blloo-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-broker-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-broker-get-user-strategy-performance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-broker-oauth-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-build-new-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-calculate-broker-stats-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-add-comment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-actions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-categories-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-chart-patterns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-comments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-datas-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-indicators-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-logics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-logics-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-notifications-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-pair-trading-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-get-patterns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-canvas-query-indicator-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-challenge-leaderboard-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-challenge-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-change-backtest-mode-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-change-strategy-category-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-change-strategy-name-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-change-strategy-timeframe-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-change-strategy-via-trainer-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-change-tp-sl-percent-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-check-for-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-check-latest-order-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-check-strategy-author-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-check-subscription-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-check-symbol-forex-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-check-symbol-type-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-check-trades-position-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-choose-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-ci-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-composer-generate-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-contact-us-form-main-web-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-copy-marketplace-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-copy-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-copy-user-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-create-live-order-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-create-market-scanner-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-create-market-scanner-universe-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-create-stripe-checkout-session-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-critical-alerts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-ctrader-access-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-ctrader-auth-callback-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-deactivate-email-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-delete-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-delete-market-scanner-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-delete-multiple-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-delete-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-deploy-live-multi-asset-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-deploy-live-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-deploy-notification-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-deploy-scanner-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-discovery-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-expert-trader-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-external-analysis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-fetch-active-live-deployments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-fetch-pricing-plan-details-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-filter-broker-stats-get-meta-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-filter-broker-user-stats-via-date-all-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-filter-broker-user-stats-via-date-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-forex-rates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-forward-test-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-generate-email-otp-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-generate-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-generate-trending-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-generate-trending-symbols-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-generate-trending-traders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-generate-view-strategy-get-canvas-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-account-balances-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-all-broker-user-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-all-live-deployments-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-all-notification-deployments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-all-report-versions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-all-user-brokers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-alltime-live-pnl-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-b2c-brokers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-benchmark-performance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-broker-api-keys-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-broker-specific-tickers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-broker-user-latency-slippage-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-broker-user-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-cohort-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-connected-broker-details-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-copiers-data-broker-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-ctrader-accounts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-ctrader-instruments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-current-registered-count-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-deploy-live-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-deployment-hint-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-deployment-notifications-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-earnings-calendar-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-explore-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-explore-strategy-favourites-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-fcm-token-web-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-fennel-accounts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-global-order-book-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-indicator-data-from-ai-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-instrument-suggestions-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-leaderboard-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-leverate-brokers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-leverate-instruments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-live-deployment-strategies-volume-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-live-deployments-aggregated-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-live-deployments-order-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-live-deps-pnl-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-live-expired-strategies-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-live-strategy-full-order-book-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-live-strategy-order-book-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-logos-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-main-pricing-plan-details-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-market-scanner-pre-built-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-market-scanner-strategies-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-market-scanner-universes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-matchtrader-symbols-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-monitor-deployments-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-monthly-live-pnl-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-multi-asset-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-notification-preference-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-open-live-order-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-p-l-live-deployed-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-post-trade-analysis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-prediction-market-trending-events-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-profitability-by-entry-probability-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-published-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-recent-fcm-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-recent-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-referred-user-count-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-report-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-scanner-deployments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-search-items-suggestions-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-showcase-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-showcase-videos-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategies-by-user-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategies-performance-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategy-add-ons-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategy-categories-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategy-details-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategy-details-collab-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategy-details-for-multiasset-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategy-from-key-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategy-library-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-strategy-performance-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-swap-values-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-symbol-data-tickers-v3-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-symbol-data-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-symbols-details-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-ticker-data-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-tickers-snapshot-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-trader-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-trending-events-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-trending-indicators-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-trending-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-trending-traders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-tv-symbol-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-user-preferences-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-user-strategy-names-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-user-walkthrough-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-get-yesterday-today-live-pnl-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-health-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/level2-hub-controller-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-ibkr-data-section-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-join-us-form-main-web-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-leverate-auth-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-leverate-util-apis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-lightspeed-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-like-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-live-strategy-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-login-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-login-user-broker-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-market-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-marketplace-child-categories-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-marketplace-entry-exit-dominance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-marketplace-filter-authors-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-marketplace-filter-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-marketplace-list-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-marketplace-long-short-dominance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-marketplace-parent-categories-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-marketplace-recent-trades-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-migrate-users-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-migration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-pre-built-strategies-view-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-prediction-market-candlesticks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-prediction-market-event-details-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-prediction-market-event-readable-names-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-prediction-market-events-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-prediction-market-strict-sl-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-profile-publish-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-public-connection-url-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-publish-explore-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-publish-to-marketplace-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-read-deployment-notifications-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-register-fcm-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-register-login-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-register-user-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-register-user-broker-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-remove-subscription-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-reset-broker-configuration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-reset-password-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-reset-user-broker-configuration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-save-addons-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-save-broker-api-keys-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-save-broker-api-keys-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-save-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-search-category-name-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-search-explore-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-search-marketplace-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-search-trending-traders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-send-canvas-attendance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-send-engine-email-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-send-otp-password-reset-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-send-sms-otp-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-session-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-set-language-preference-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-set-notification-config-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-set-notification-preference-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-set-nudges-tracker-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-set-strategy-size-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-set-user-walkthrough-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-share-invitation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-strategies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-strategy-trainer-try-action-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-strategy-trainer-try-tpsl-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-stripe-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-submit-email-for-video-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-support-request-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-technical-analysis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-tess-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-test-twitter-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-trading-challenge-cambridge-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-trading-challenge-email-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-trading-challenge-oxford-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-trading-challenge-tracker-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-trading-challenge-ww-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-undeploy-live-deployment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-undeploy-live-multi-asset-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-undeploy-live-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-undeploy-notification-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-undeploy-scanner-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-unlike-strategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-unlok-util-apis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-live-deployment-flag-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-live-deployment-order-flag-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-live-order-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-live-trade-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-live-trade-in-order-book-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-market-scanner-universe-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-user-description-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-user-preferences-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-update-user-socials-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-upgrade-plan-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-upload-backtest-report-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-upload-profile-image-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-upload-strategy-image-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-users-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-validate-sms-otp-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-verify-otp-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-verify-session-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-verify-user-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/level2-verify-user-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   packages/level2-packages.yml:
